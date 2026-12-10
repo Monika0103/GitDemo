@@ -3,7 +3,7 @@ name: Mona_workflow
 on: workflow_dispatch
 
 Job:
-  build-demo:
+  build:
     run-on: ubuntu-latest
     steps:
       -name: write echo
