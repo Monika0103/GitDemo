@@ -6,8 +6,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: writeecho
+      - name: writeechoo
         run: echo "Hello World"
 
-      - name: secondline
+      - name: secondlinee
         run: echo "Goodbye"
