@@ -4,7 +4,7 @@ on: workflow_dispatch
 
 Job:
   build-demo:
-  run-on: ubuntu-latest
+    run-on: ubuntu-latest
     steps:
       -name: write echo
       run: echo"Hello Monika"
