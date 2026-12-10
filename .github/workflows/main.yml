@@ -1,0 +1,13 @@
+name: Mona_workflow
+
+on: workflow_dispatch
+
+Job:
+  build-demo:
+  run-on: env:
+    steps:
+      -name: write echo
+      run: echo"Hello Monika"
+
+      -name: second line
+      run: echo"Goodbye"
