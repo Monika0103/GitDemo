@@ -2,12 +2,12 @@ name: Mona_workflow
 
 on: workflow_dispatch
 
-Job:
+jobs:
   build:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
-      -name: write echo
-       run: echo "Hello Monika"
+      - name: writeecho
+        run: echo "Hello World"
 
-      -name: second line
-       run: echo "Goodbye"
+      - name: secondline
+        run: echo "Goodbye"
