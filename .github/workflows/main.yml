@@ -7,7 +7,7 @@ Job:
     run-on: ubuntu-latest
     steps:
       -name: write echo
-      run: echo"Hello Monika"
+       run: echo "Hello Monika"
 
       -name: second line
-      run: echo"Goodbye"
+       run: echo "Goodbye"
